@@ -1,7 +1,7 @@
 1. 패키지 구조는 다음과 같다.
 ```
 | domain
-  | Entity 이름
+  | Entity 이름 (이곳에 entity와 repository를 생성한다)
 | service
   | dto
 | utils(이곳에 assembler등을 생성한다.)
