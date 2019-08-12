@@ -1,10 +1,12 @@
 1. 패키지 구조는 다음과 같다.
+```
 | domain
   | Entity 이름
 | service
   | dto
 | utils(이곳에 assembler등을 생성한다.)
 | controller
+```
 
 2. 코딩 규칙은 다음과 같다.
  - service의 delete를 제외한 모든 메서드는 반환값을 가져아한다.
