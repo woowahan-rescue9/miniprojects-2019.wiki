@@ -5,6 +5,7 @@
 | service
   | dto
 | utils(이곳에 assembler등을 생성한다.)
+| exception
 | controller
 ```
 
