@@ -8,7 +8,7 @@
  - 한줄 소개 (max : 50자)
 
 2. User Controller 구현
- - 메인 페이지 이동 (GET : /)
+ - 메인 페이지 이동 (GET : /) //TODO
  - 가입 요청 (POST : /users)
  - 마이 페이지 이동 (GET : /users/{id})
  - 수정 요청 (PUT : api/users/{id})
