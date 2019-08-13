@@ -12,6 +12,7 @@
  - 가입 요청 (POST : /users)
  - 마이 페이지 이동 (GET : /users/{id})
  - 수정 요청 (PUT : api/users/{id})
+    - 비정상인 입력
  - 탈퇴 요청 (DELETE : /users/{id})
 
 3. User Service 구현
