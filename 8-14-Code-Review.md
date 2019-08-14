@@ -29,11 +29,11 @@
 - [ ] interceptor config * or ** 
 - [ ] uri에 api붙일지 안붙일지
 - [ ] uri 상수 처리
-- [ ] 수정 됐을 때 Session
-- [ ] sessionuser의 위치 
-- [ ] redirect view 대신 string 
-- [ ] SessionUser -> DTO
-- [ ] SessionUser naming
+- [x] 수정 됐을 때 Session
+- [x] sessionuser의 위치 
+- [x] redirect view 대신 string 
+- [x] SessionUser -> DTO
+- [x] SessionUser naming
 - [ ] test code method naming
 -----------------------------------------------
 추가 이슈
