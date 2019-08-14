@@ -35,3 +35,6 @@
 - [ ] SessionUser -> DTO
 - [ ] SessionUser naming
 - [ ] test code method naming
+-----------------------------------------------
+추가 이슈
+- [ ] UserAssembler static 메서드 통일 (?)
