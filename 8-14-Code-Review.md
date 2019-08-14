@@ -31,5 +31,4 @@
 27. redirect view 대신 string 
 28. SessionUser -> DTO
 29. SessionUser naming
-
 30. test code method naming
