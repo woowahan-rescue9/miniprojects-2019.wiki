@@ -1,4 +1,4 @@
-### Yesterday
+## Yesterday
 1. 반, 코니
     - Comment, Article 구현 완료
 
@@ -6,7 +6,7 @@
     - User 구현 거의 완료
 
 -------------------------------------------
-### Today
+## Today
 1. 도넛
    - 메인 페이지 (로그인, 회원가입)
 
@@ -19,8 +19,8 @@
     - User : argument resolver
     - entity validator
 -------------------------------------------
-### 코드 리뷰 
-# Article, Comment
+## 코드 리뷰 
+### Article, Comment
 1. Exception naming ex) NotFound.. or ..NotFound
 2. User isPresent 할지 말지
 3. User 생성자 private
@@ -35,9 +35,18 @@
 12. Article, Comment Interceptor test
 13. service test 통일 x
 
-# User
+### User
 14. entity type 
 15. 기본 생성자 private
 16. toString : 로그 찍기
 17. assembler encryptor 인스턴스 떄문에 non-static => 통일 x
 18. isMatch할지 객체에 메세지 던질지, naming
+19. Transactional class or update
+20. find transactional(readOnly)
+21. user delete isPresent로 변경
+22. interceptor config * or ** 
+23. uri에 api붙일지 안붙일지
+24. uri 상수 처리
+25. 수정 됐을 때 Session
+26. sessionuser의 위치 
+27. redirect view 대신 string redirect:
