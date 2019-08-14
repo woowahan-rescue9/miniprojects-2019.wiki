@@ -1,6 +1,6 @@
 ## 코드 리뷰 
 ### Article, Comment
-1. Exception naming ex) NotFound.. or ..NotFound
+1. [x] Exception naming ex) NotFound.. or ..NotFound
 2. User isPresent 할지 말지
 3. User 생성자 private
 4. LocalDateTime front에서 formatting
