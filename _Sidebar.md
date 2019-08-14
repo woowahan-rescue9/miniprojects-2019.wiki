@@ -5,5 +5,5 @@
 ## 기능 구현 목록
 - [1주차](https://github.com/woowahan-rescue9/miniprojects-2019/wiki/%EA%B8%B0%EB%8A%A5-%EA%B5%AC%ED%98%84-%EB%AA%A9%EB%A1%9D---1%EC%A3%BC%EC%B0%A8(08.12-~-08.19))
     - [User Entity TODO List](https://github.com/woowahan-rescue9/miniprojects-2019/wiki/User-Entity-Todo-List)
-    - [8/14 Daily](https://github.com/woowahan-rescue9/miniprojects-2019/wiki/8-14-Daily-Meeting)
-    - [8/14 Code Review](https://github.com/woowahan-rescue9/miniprojects-2019/wiki/8-14-Daily-Meeting)
+    - [8/14 Daily & Code Review](https://github.com/woowahan-rescue9/miniprojects-2019/wiki/8-14-Daily-Meeting)
+  
