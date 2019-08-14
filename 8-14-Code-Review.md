@@ -29,3 +29,5 @@
 25. 수정 됐을 때 Session
 26. sessionuser의 위치 
 27. redirect view 대신 string 
+28. SessionUser -> DTO
+29. SessionUser naming
