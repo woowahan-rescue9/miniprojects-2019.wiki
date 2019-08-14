@@ -11,13 +11,13 @@
 - [ ] article, comment validation (?)
 - [ ] timeline show 어떤 식으로 뿌려줄지 (시간순, ...?)
 - [ ] Interceptor 추가 구현 
-- [ ] Article, Comment Interceptor test
+- [x] Article, Comment Interceptor test
 - [ ] service test 통일 x
 
 ### User
 - [ ] entity type 
-- [ ] 기본 생성자 private
-- [ ] toString : 로그 찍기
+- [x] 기본 생성자 private
+- [x] toString : 로그 찍기
 - [ ] assembler encryptor 인스턴스 떄문에 non-static => 통일 x
 - [x] isMatch할지 객체에 메세지 던질지, naming
      => User에 checkEncryptedPassword 추가하는 것으로 변경
