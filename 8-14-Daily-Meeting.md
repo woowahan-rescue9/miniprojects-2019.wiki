@@ -15,4 +15,4 @@
 
 3. 쿠기, 코
     - User : argument resolver
- - entity validator
+    - entity validator
