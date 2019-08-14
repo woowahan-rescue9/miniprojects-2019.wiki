@@ -1,6 +1,9 @@
 ## [우리팀 규칙](https://github.com/woowahan-rescue9/miniprojects-2019/wiki/%EC%9A%B0%EB%A6%AC%ED%8C%80-%EA%B7%9C%EC%B9%99)
 
-## [개발 Rule](https://github.com/woowahan-rescue9/miniprojects-2019/wiki/%EA%B0%9C%EB%B0%9C-Rule)
+## [개발 Docs]
+- [개발 규칙](https://github.com/woowahan-rescue9/miniprojects-2019/wiki/%EA%B0%9C%EB%B0%9C-Rule)
+- [개발 참고 문서]
+   - [AWS-EC2 접속 방법](https://github.com/woowahan-rescue9/miniprojects-2019/wiki/AWS-EC2-%EC%A0%91%EC%86%8D%EB%B0%A9%EB%B2%95)
 
 ## 기능 구현 목록
 - [1주차](https://github.com/woowahan-rescue9/miniprojects-2019/wiki/%EA%B8%B0%EB%8A%A5-%EA%B5%AC%ED%98%84-%EB%AA%A9%EB%A1%9D---1%EC%A3%BC%EC%B0%A8(08.12-~-08.19))
