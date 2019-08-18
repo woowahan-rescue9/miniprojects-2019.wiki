@@ -11,3 +11,5 @@
 11. 게시글에서 프로필 누르면 그사람 타임라인으로 넘어가게
 12. 댓글 수정 버튼
 13. logout을 post로 해보는 것은 어떨까
+ > https://stackoverflow.com/questions/3521290/logout-get-or-post
+14. 페이징 처리는 어떻게 하면 좋을까
