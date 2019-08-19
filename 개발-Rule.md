@@ -15,6 +15,10 @@
 
  - toEntity, toDto는 모두 Assembler에서 처리해준다.
 
+3. 커밋 메시지 규칙은 다음과 같다.
+```
+feat: Article CRUD 구현
+refactor: 피드백 반영
+```
 
-
-  
+4. develop 브랜치에 본인의 PR을 Merge할 때 해당 커밋도 위의 규칙을 따른다.
