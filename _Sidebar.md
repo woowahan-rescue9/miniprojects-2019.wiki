@@ -11,3 +11,4 @@
     - [8/14 Daily](https://github.com/woowahan-rescue9/miniprojects-2019/wiki/8-14-Daily-Meeting)
     - [8/14 Code Review](https://github.com/woowahan-rescue9/miniprojects-2019/wiki/8-14-Code-Review)
     - [8/18 Issue](https://github.com/woowahan-rescue9/miniprojects-2019/wiki/8-18-Online-회의-Issue)
+- [2주차]
