@@ -15,7 +15,7 @@
 
  - toEntity, toDto는 모두 Assembler에서 처리해준다.
 
-3. 커밋 메시지 규칙은 다음과 같다.
+3. 커밋 메시지 예시는 다음과 같다.
 ```
 feat: Article CRUD 구현
 refactor: 피드백 반영
