@@ -1,11 +1,14 @@
 ## TODO LIST
+### FRONT
 1. front 리팩토링
 2. 댓글 수정(coverUrl, introduction) /삭제
 3. 프로필 페이지
 4. 게시하기 버튼
+6. 회원가입 실패 시 초기화 설정
+### BOTH
 4. 자기 게시글 아니면 수정/삭제 버튼
 5. 게시글/댓글 조회 전체 불러오기
-6. 회원가입 실패 시 초기화 설정
+### BACK
 1. Exception handler
 1. 좋아요 갯수
 2. 댓글 갯수
