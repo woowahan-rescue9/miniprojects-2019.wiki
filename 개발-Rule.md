@@ -21,4 +21,4 @@ feat: Article CRUD 구현
 refactor: 피드백 반영
 ```
 
-4. develop 브랜치에 본인의 PR을 Merge할 때 해당 커밋도 위의 규칙을 따른다.
+4. develop 브랜치에 본인의 PR을 Merge할 때 해당 커밋도 위의 규칙을 따른다. 본인의 PR은 본인이 Merge해야 하며, 최소 두 명 이상의 Approve를 받아야 한다. (설정 완료)
