@@ -17,3 +17,4 @@
     - [8/20 회고](https://github.com/woowahan-rescue9/miniprojects-2019/wiki/8-20-Daily)
     - [8/20 Daily](https://github.com/woowahan-rescue9/miniprojects-2019/wiki/8-20-Daily)
     - [8/21 Daily](https://github.com/woowahan-rescue9/miniprojects-2019/wiki/8-21-Daily)
+    - [8/22 Daily]()
