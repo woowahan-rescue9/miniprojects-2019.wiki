@@ -18,3 +18,4 @@
     - [8/20 Daily](https://github.com/woowahan-rescue9/miniprojects-2019/wiki/8-20-Daily)
     - [8/21 Daily](https://github.com/woowahan-rescue9/miniprojects-2019/wiki/8-21-Daily)
     - [8/22 Daily](https://github.com/woowahan-rescue9/miniprojects-2019/wiki/8-22-Daily)
+    - [8/23 Daily](https://github.com/woowahan-rescue9/miniprojects-2019/wiki/8-23-Daily)
