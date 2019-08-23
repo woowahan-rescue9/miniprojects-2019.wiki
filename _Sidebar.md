@@ -12,7 +12,7 @@
     - [8/14 Code Review](https://github.com/woowahan-rescue9/miniprojects-2019/wiki/8-14-Code-Review)
     - [8/18 Issue](https://github.com/woowahan-rescue9/miniprojects-2019/wiki/8-18-Online-회의-Issue)
     - [8/19 Daily](https://github.com/woowahan-rescue9/miniprojects-2019/wiki/8-19-Daily)
-    - [8/19 회고](https://github.com/woowahan-rescue9/miniprojects-2019/wiki/8-19-%ED%9A%8C%EA%B3%A0)
+    - [1주차 회고](https://github.com/woowahan-rescue9/miniprojects-2019/wiki/8-19-%ED%9A%8C%EA%B3%A0)
 - [2주차](https://github.com/woowahan-rescue9/miniprojects-2019/wiki/2%EC%A3%BC%EC%B0%A8-TODO-List)
     - [8/20 회고](https://github.com/woowahan-rescue9/miniprojects-2019/wiki/8-20-Daily)
     - [8/20 Daily](https://github.com/woowahan-rescue9/miniprojects-2019/wiki/8-20-Daily)
