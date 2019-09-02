@@ -20,4 +20,4 @@
     - [8/22 Daily](https://github.com/woowahan-rescue9/miniprojects-2019/wiki/8-22-Daily)
     - [8/23 Daily](https://github.com/woowahan-rescue9/miniprojects-2019/wiki/8-23-Daily)
     - [2주차 회고](https://github.com/woowahan-rescue9/miniprojects-2019/wiki/8-23-%ED%9A%8C%EA%B3%A0)
-- [3주차](https://github.com/woowahan-rescue9/miniprojects-2019/wiki/2%EC%A3%BC%EC%B0%A8-TODO-List)
+- [3주차]()
