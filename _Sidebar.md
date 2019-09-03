@@ -23,3 +23,4 @@
 - [3주차]()
     - [8/29 Daily](https://github.com/woowahan-rescue9/miniprojects-2019/wiki/8-29-Daily)
     - [9/2 Daily](https://github.com/woowahan-rescue9/miniprojects-2019/wiki/9-2-Daily)
+    - [9/3 Daily](https://github.com/woowahan-rescue9/miniprojects-2019/wiki/9-3-Daily)
