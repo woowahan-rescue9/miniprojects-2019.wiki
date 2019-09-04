@@ -24,3 +24,4 @@
     - [8/29 Daily](https://github.com/woowahan-rescue9/miniprojects-2019/wiki/8-29-Daily)
     - [9/2 Daily](https://github.com/woowahan-rescue9/miniprojects-2019/wiki/9-2-Daily)
     - [9/3 Daily](https://github.com/woowahan-rescue9/miniprojects-2019/wiki/9-3-Daily)
+- 최종회고(https://github.com/woowahan-rescue9/miniprojects-2019/wiki/%EC%B5%9C%EC%A2%85-%ED%9A%8C%EA%B3%A0)
